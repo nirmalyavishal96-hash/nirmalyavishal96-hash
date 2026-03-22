@@ -1,16 +1,18 @@
-## Hi there 👋
+# 👋 Hi, I'm Nirmalya Das
 
-<!--
-**nirmalyavishal96-hash/nirmalyavishal96-hash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 DevOps Engineer | AWS | Terraform | Kubernetes | CI/CD  
 
-Here are some ideas to get you started:
+## 🛠 Tech Stack
+- Cloud: AWS, Azure
+- IaC: Terraform, Ansible
+- Containers: Docker, Kubernetes
+- CI/CD: Jenkins, GitHub Actions
+- Monitoring: Prometheus, Grafana
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔥 Projects
+- Terraform AWS Infrastructure
+- Kubernetes Deployment
+- CI/CD Pipeline
+
+## 📫 Connect with me
+LinkedIn: <www.linkedin.com/in/nirmalya-das-b8b314168>
