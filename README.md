@@ -15,4 +15,4 @@
 - CI/CD Pipeline
 
 ## 📫 Connect with me
-LinkedIn: <www.linkedin.com/in/nirmalya-das-b8b314168>
+LinkedIn: www.linkedin.com/in/nirmalya-das-b8b314168
