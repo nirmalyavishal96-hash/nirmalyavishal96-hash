@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Nirmalya Das
 
-🚀 DevOps Engineer | AWS | Terraform | Kubernetes | CI/CD  
+🚀 Cloud & DevOps Enthusiast | AWS | Terraform | Kubernetes | CI/CD  
 💡 Passionate about building scalable, automated, and production-ready systems
 
 ---
